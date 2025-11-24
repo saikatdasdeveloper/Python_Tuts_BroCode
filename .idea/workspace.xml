@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="78878add-84bf-4a56-9351-596af543da15" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Python_Tuts_BroCode.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2d_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/Array/second_largest_element.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/arithmatic_math.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/conditions_logical_operator_conditional_expression.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/function_prac.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/math_practise.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mini_game/rock_paper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practise_p2/ch1_var.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practise_p2/ch2_user_in.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practise_p2/ch3_arithmatic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practise_p2/ch4_if_else.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/random_practise_lib.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/str_mthds.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/var_type_cast_input.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="35mdK43GzhUQVBZN8VHpHSjDwdT" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.2d_list.executor": "Run",
+    "Python.arithmatic_math.executor": "Run",
+    "Python.ch1_var.executor": "Run",
+    "Python.ch2_arithmatic.executor": "Run",
+    "Python.ch2_user_in.executor": "Run",
+    "Python.ch3_arithmatic.executor": "Run",
+    "Python.conditions_logical_operator_conditional_expression.executor": "Run",
+    "Python.function_prac.executor": "Run",
+    "Python.math_practise.executor": "Run",
+    "Python.random_practise_lib.executor": "Run",
+    "Python.rock_paper.executor": "Run",
+    "Python.second_largest_element.executor": "Run",
+    "Python.str_mthds.executor": "Run",
+    "Python.var_type_cast_input.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="78878add-84bf-4a56-9351-596af543da15" name="Changes" comment="" />
+      <created>1763719114037</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763719114037</updated>
+    </task>
+    <servers />
+  </component>
+</project>
